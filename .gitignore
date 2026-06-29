@@ -1,0 +1,36 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Notebooks (contain test data / API outputs)
+*.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Data & logs (may contain personal info)
+Data_me/
+logs/
+*.log
+evaluations/
+eval_results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

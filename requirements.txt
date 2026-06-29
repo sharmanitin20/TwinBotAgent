@@ -1,0 +1,8 @@
+langchain_groq
+groq
+requests
+gradio
+python-dotenv
+pypdf
+rank_bm25
+ipykernel
